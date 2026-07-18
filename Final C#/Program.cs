@@ -2,7 +2,7 @@
 using System.Text;
 using Newtonsoft.Json;
 using Newtonsoft.Json.Converters;
-
+//Ya Allah!
 namespace IsElanlariSistemi;
 
 public class DuplicateUsernameException : Exception
